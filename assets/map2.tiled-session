@@ -1,0 +1,92 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "mapp.tmx",
+    "automapping.whileDrawing": false,
+    "expandedProjectPaths": [
+        "maps/tilesets",
+        ".",
+        "maps"
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        ":/automap-tiles.tsx": {
+            "scaleInDock": 1
+        },
+        "mapp.tmx": {
+            "scale": 3.8281481481481476,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 143.93382352941177,
+                "y": 143.93382352941177
+            }
+        },
+        "maps/border.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "maps/floor.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "maps/map.tmx": {
+            "scale": 2,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 144,
+                "y": 144
+            }
+        },
+        "maps/tilesets/grass.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 45
+        },
+        "maps/tilesets/grass2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 23
+        },
+        "maps/tilesets/grass3.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "maps/tilesets/wall.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 23
+        }
+    },
+    "last.externalTilesetPath": "/home/floppydisk/Code/rust/gamer/assets/maps/tilesets",
+    "last.imagePath": "/home/floppydisk/Code/rust/gamer/assets/maps/tilesets",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 9,
+    "map.tileWidth": 9,
+    "openFiles": [
+        "maps/tilesets/grass.tsx",
+        "maps/tilesets/grass2.tsx",
+        "maps/tilesets/wall.tsx",
+        "maps/map.tmx",
+        "maps/floor.tsx",
+        "maps/tilesets/grass3.tsx",
+        "maps/border.tsx",
+        "mapp.tmx"
+    ],
+    "project": "map2.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "maps/tilesets/grass.tsx",
+        "maps/tilesets/grass2.tsx",
+        "maps/tilesets/wall.tsx",
+        "maps/map.tmx",
+        "maps/floor.tsx",
+        "maps/tilesets/grass3.tsx",
+        "maps/border.tsx",
+        "mapp.tmx"
+    ],
+    "tileset.lastUsedFilter": "Tiled tileset files (*.tsx *.xml)",
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 9,
+        "width": 9
+    }
+}
