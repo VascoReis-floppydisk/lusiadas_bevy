@@ -2,13 +2,16 @@ use bevy::prelude::*;
 use bevy_ecs_tiled::prelude::*;
 use bevy::window::*;
 use bevy::time::Timer;
+use rand::Rng;
 fn main() {
     App::new()
         .insert_resource(MouseWorldPosition(Vec2::ZERO))
         .insert_resource(ClearColor(Color::srgb(0.3843, 0.6431, 0.4666)))
         .add_plugins(DefaultPlugins.set(ImagePlugin::default_nearest()))
         .add_plugins(TiledPlugin::default())
+        .insert_resource(Facing::Right)
         .add_systems(Startup,change_window_mode)
+        .add_systems(Startup,enemy)
         .add_systems(Startup,play_background_audio)
         .add_systems(Startup,spawn_map)
         .add_systems(Startup,setup)
@@ -17,6 +20,7 @@ fn main() {
         .add_systems(Update,slash)
         .add_systems(Update,slash_lifetime_system)
         .add_systems(Update,sync_physical_to_transform)
+        .add_systems(Update,sync_knife_physical_to_transform)
         .add_systems(Update, knife_point_to_cursor)
         .add_systems(Update, slash_point_to_cursor)
         .add_systems(Update, mouse)
@@ -50,6 +54,9 @@ struct Knife;
 struct Slash;
 
 #[derive(Component)]
+struct Enemy;
+
+#[derive(Component,Copy, Clone)]
 struct AnimationIndices {
     first: usize,
     last: usize,
@@ -66,6 +73,14 @@ struct MouseWorldPosition(pub Vec2);
 
 #[derive(Component)]
 struct SlashLifetime(Timer);
+
+#[derive(Resource, PartialEq, Eq, Copy, Clone, Debug)]
+enum Facing {
+    Left,
+    Right,
+}
+
+pub const NUMBER_OF_ENEMIES: usize = 4;
 
 fn change_window_mode(mut windows: Query<&mut Window, With<PrimaryWindow>>) {
     for mut window in windows.iter_mut() {
@@ -90,7 +105,6 @@ fn mouse(
         mouse_pos.0 = world_pos;
     }
 }
-
 
 fn play_background_audio(
   asset_server: Res<AssetServer>,
@@ -233,11 +247,11 @@ fn slash_point_to_cursor(
 
 fn setup(mut commands: Commands, asset_server: Res<AssetServer>,mut texture_atlas_layouts: ResMut<Assets<TextureAtlasLayout>>) {
     let texture = asset_server.load("maps/tilesets/vascog.png");
-    let layout = TextureAtlasLayout::from_grid(UVec2::splat(9), 3, 1, None, None);
+    let layout = TextureAtlasLayout::from_grid(UVec2::splat(9), 3, 1, None, None);  
     let texture_atlas_layout = texture_atlas_layouts.add(layout);
     let animation_indices = AnimationIndices { first: 0, last: 2 };
-    
-    commands.spawn((
+
+     commands.spawn((
         Sprite::from_atlas_image(
             texture,
             TextureAtlas {
@@ -256,6 +270,46 @@ fn setup(mut commands: Commands, asset_server: Res<AssetServer>,mut texture_atla
                 PhysicalTranslation::default(),
         PreviousPhysicalTranslation::default(),
     ));
+}
+
+fn enemy(
+    mut commands: Commands,
+    asset_server: Res<AssetServer>,
+    mut texture_atlas_layouts: ResMut<Assets<TextureAtlasLayout>>,
+) {
+    let texture = asset_server.load("maps/tilesets/pirate.png");
+    let layout = TextureAtlasLayout::from_grid(UVec2::splat(9), 3, 1, None, None);
+    let texture_atlas_layout = texture_atlas_layouts.add(layout);
+    let animation_indices = AnimationIndices { first: 0, last: 2 };
+    let mut rng = rand::rng();
+
+    for _ in 0..NUMBER_OF_ENEMIES {
+        let random_x = rng.random_range(-1200.0..1200.0);
+        let random_y = rng.random_range(-1200.0..1200.0);
+
+         if ((random_x > 550.0 && random_x < 600.0) ||
+            (random_x > -600.0 && random_x < -550.0)) &&
+            ((random_y > 550.0 && random_y < 600.0) ||
+            (random_y > -600.0 && random_y < -550.0)) {
+            break;
+            }
+        commands.spawn((
+            Sprite::from_atlas_image(
+                texture.clone(),
+                TextureAtlas {
+                    layout: texture_atlas_layout.clone(),
+                    index: animation_indices.first,
+                },
+            ),
+            Name::new("Enemy"),
+            Enemy,
+            IsMoving(false),
+            Transform::from_xyz(random_x, random_y, 5.0).with_scale(Vec3::splat(4.0)),
+            animation_indices,
+            AnimationTimer(Timer::from_seconds(0.5, TimerMode::Repeating)),
+            Velocity::default(),
+        ));
+    }
 }
 
 fn animate_sprite_if_moving(
@@ -307,14 +361,17 @@ fn update_camera(
 }
 
 fn handle_input(
-    mut commands: Commands,
+    mut commands: Commands, 
     focused_windows: Query<(Entity, &Window)>,
     keyboard_input: Res<ButtonInput<KeyCode>>,
-    mut query: Query<(&mut AccumulatedInput, &mut Velocity, &mut IsMoving)>,
+    mut query: Query<(&mut AccumulatedInput, &mut Velocity, &mut IsMoving), With<Player>>,
+    mut sprite_query: Query<(&mut Sprite, &Transform), With<Player>>,
+    mut knife_query: Query<&mut PhysicalTranslation, With<Knife>>,
+    mut facing: ResMut<Facing>,
 ) {
     const SPEED: f32 = 210.0;
-    for (mut input, mut velocity, mut is_moving) in query.iter_mut() {
 
+    for (mut input, mut velocity, mut is_moving) in query.iter_mut() {
         if keyboard_input.pressed(KeyCode::KeyW) {
             input.y += 1.0;
             is_moving.0 = true;
@@ -323,6 +380,22 @@ fn handle_input(
             input.y -= 1.0;
             is_moving.0 = true;
         }
+
+        if keyboard_input.just_pressed(KeyCode::KeyA) {
+            *facing = Facing::Left;
+
+            if let Ok((mut sprite, _)) = sprite_query.single_mut() {
+                sprite.flip_x = true;
+            }
+        }
+        if keyboard_input.just_pressed(KeyCode::KeyD) {
+            *facing = Facing::Right;
+
+            if let Ok((mut sprite, _)) = sprite_query.single_mut() {
+                sprite.flip_x = false;
+            }
+        }
+
         if keyboard_input.pressed(KeyCode::KeyA) {
             input.x -= 1.0;
             is_moving.0 = true;
@@ -331,18 +404,30 @@ fn handle_input(
             input.x += 1.0;
             is_moving.0 = true;
         }
+
         for (window, focus) in focused_windows.iter() {
-        if !focus.focused {
-            continue;
-        }
+            if !focus.focused {
+                continue;
+            }
 
-        if keyboard_input.pressed(KeyCode::Escape) {
-            commands.entity(window).despawn();
-           }
+            if keyboard_input.pressed(KeyCode::Escape) {
+                commands.entity(window).despawn();
+            }
         }
-
 
         velocity.0 = input.extend(0.0).normalize_or_zero() * SPEED;
+    }
+
+    if let (Ok((_sprite, player_transform)), Ok(mut knife_translation)) =
+        (sprite_query.single(), knife_query.single_mut())
+    {
+        let offset = match *facing {
+            Facing::Left => -17.5,
+            Facing::Right => 17.5,
+        };
+
+        knife_translation.x = player_transform.translation.x + offset;
+        knife_translation.y = player_transform.translation.y - 12.5;
     }
 }
 
@@ -371,6 +456,14 @@ fn advance_physics(
 
 fn sync_physical_to_transform(
     mut query: Query<(&PhysicalTranslation, &mut Transform), With<Slash>>,
+) {
+    for (physical_translation, mut transform) in query.iter_mut() {
+        transform.translation = physical_translation.0;
+    }
+}
+
+fn sync_knife_physical_to_transform(
+    mut query: Query<(&PhysicalTranslation, &mut Transform), With<Knife>>,
 ) {
     for (physical_translation, mut transform) in query.iter_mut() {
         transform.translation = physical_translation.0;
