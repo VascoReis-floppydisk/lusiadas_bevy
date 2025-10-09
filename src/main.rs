@@ -17,6 +17,8 @@ fn main() {
         .add_systems(Startup,setup)
         .add_systems(Startup,knife)
         .add_systems(Startup,camera)
+        .add_systems(Startup,spawn_slash)
+        .add_systems(Update, slash_visibility_delay_system)
         .add_systems(Update,slash)
         .add_systems(Update,slash_lifetime_system)
         .add_systems(Update,sync_physical_to_transform)
@@ -79,6 +81,10 @@ enum Facing {
     Left,
     Right,
 }
+
+#[derive(Component)]
+struct VisibilityDelay(Timer);
+
 
 pub const NUMBER_OF_ENEMIES: usize = 4;
 
@@ -174,40 +180,33 @@ fn knife_point_to_cursor(
     }
 }
 
-fn slash(
-    mut commands: Commands,
-    asset_server: Res<AssetServer>,
-    mouser: Res<ButtonInput<MouseButton>>,
-    mut slashy: Query<(Entity, &mut Visibility, &mut SlashLifetime), With<Slash>>,
-) {
+fn spawn_slash(mut commands: Commands, asset_server: Res<AssetServer>) {
     let texture = asset_server.load("maps/tilesets/slash.png");
-    let initial_pos = Vec3::new(17.5, -12.5, 2.0);
+    let initial_pos = Vec3::new(0.0, 0.0, 5.0);
 
-    if slashy.is_empty() {
-        commands.spawn((
-            Sprite::from_image(texture),
-            Name::new("Slash"),
-            Slash,
-            IsMoving(false),
-            Transform::from_xyz(17.5, -12.5, 2.0).with_scale(Vec3::splat(4.0)),
-            AnimationTimer(Timer::from_seconds(0.5, TimerMode::Repeating)),
-            Velocity::default(),
-            AccumulatedInput::default(),
-            PhysicalTranslation(initial_pos),
-            PreviousPhysicalTranslation(initial_pos),
-            Visibility::Hidden,
-            SlashLifetime(Timer::from_seconds(0.1, TimerMode::Once)),
-        ));
-    }
+    let mut lifetime_timer = Timer::from_seconds(0.08, TimerMode::Once);
+    lifetime_timer.pause(); // Don't start yet
 
-    if mouser.just_pressed(MouseButton::Left) {
-        for (_entity, mut visibility, mut timer) in slashy.iter_mut() {
-            *visibility = Visibility::Visible;
-            timer.0.reset();
-            timer.0.unpause();
-        }
-    }
+    let mut delay_timer = Timer::from_seconds(0.05, TimerMode::Once);
+    delay_timer.pause(); // Will be unpaused on click
+
+    commands.spawn((
+        Sprite::from_image(texture),
+        Name::new("Slash"),
+        Slash,
+        IsMoving(false),
+        Transform::from_translation(initial_pos).with_scale(Vec3::splat(4.0)),
+        AnimationTimer(Timer::from_seconds(0.1, TimerMode::Repeating)),
+        Velocity::default(),
+        AccumulatedInput::default(),
+        PhysicalTranslation(initial_pos),
+        PreviousPhysicalTranslation(initial_pos),
+        Visibility::Hidden, // Start hidden
+        SlashLifetime(lifetime_timer),
+        VisibilityDelay(delay_timer),
+    ));
 }
+
 
 fn slash_lifetime_system(
     time: Res<Time>,
@@ -219,6 +218,67 @@ fn slash_lifetime_system(
         if timer.0.finished() {
             *visibility = Visibility::Hidden;
             timer.0.pause();
+        }
+    }
+}
+
+fn slash(
+    mouser: Res<ButtonInput<MouseButton>>,
+    mut slash_query: Query<(
+        &mut Visibility,
+        &mut SlashLifetime,
+        &mut VisibilityDelay,
+        &mut PhysicalTranslation,
+        &mut PreviousPhysicalTranslation,
+    ), With<Slash>>,
+    knife_query: Query<&Transform, With<Knife>>,
+) {
+    if mouser.just_pressed(MouseButton::Left) {
+        if let Ok(knife_transform) = knife_query.single() {
+            for (
+                mut visibility,
+                mut lifetime_timer,
+                mut delay_timer,
+                mut physical_translation,
+                mut previous_translation,
+            ) in slash_query.iter_mut()
+            {
+                // Position it immediately
+                physical_translation.0 = knife_transform.translation;
+                previous_translation.0 = knife_transform.translation;
+
+                // Stay hidden
+                *visibility = Visibility::Hidden;
+
+                // Start delay
+                delay_timer.0.reset();
+                delay_timer.0.unpause();
+
+                // Ensure lifetime doesn't tick yet
+                lifetime_timer.0.pause();
+            }
+        }
+    }
+}
+
+fn slash_visibility_delay_system(
+    time: Res<Time>,
+    mut query: Query<(&mut VisibilityDelay, &mut Visibility, &mut SlashLifetime)>,
+) {
+    for (mut delay_timer, mut visibility, mut lifetime) in query.iter_mut() {
+        if delay_timer.0.paused() {
+            continue;
+        }
+
+        delay_timer.0.tick(time.delta());
+
+        if delay_timer.0.finished() {
+            *visibility = Visibility::Visible;
+
+            lifetime.0.reset();
+            lifetime.0.unpause();
+
+            delay_timer.0.pause(); // Prevent re-triggering
         }
     }
 }
