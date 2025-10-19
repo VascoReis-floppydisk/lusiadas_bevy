@@ -1,6 +1,6 @@
 [
   {
-    "id": 361,
+    "id": 260,
     "name": "(bevy_ecs::entity::Entity, bevy_ecs_tilemap::tiles::TilePos, u32)",
     "type": "class",
     "useAs": [
@@ -28,7 +28,7 @@
     ]
   },
   {
-    "id": 360,
+    "id": 259,
     "name": "(bevy_ecs::entity::Entity, u32)",
     "type": "class",
     "useAs": [
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "id": 556,
+    "id": 467,
     "name": "(u16, u16)",
     "type": "class",
     "useAs": [
@@ -72,7 +72,7 @@
     ]
   },
   {
-    "id": 455,
+    "id": 346,
     "name": "(u8, u8)",
     "type": "class",
     "useAs": [
@@ -94,7 +94,7 @@
     ]
   },
   {
-    "id": 33,
+    "id": 180,
     "name": "bevy_animation::graph::AnimationGraphHandle",
     "type": "class",
     "useAs": [
@@ -111,7 +111,7 @@
     ]
   },
   {
-    "id": 246,
+    "id": 254,
     "name": "bevy_asset::assets::AssetIndex",
     "type": "class",
     "useAs": [
@@ -133,7 +133,7 @@
     ]
   },
   {
-    "id": 87,
+    "id": 46,
     "name": "bevy_audio::audio::DefaultSpatialScale",
     "type": "class",
     "useAs": [
@@ -157,7 +157,7 @@
     ]
   },
   {
-    "id": 320,
+    "id": 532,
     "name": "bevy_audio::audio::PlaybackMode",
     "type": "class",
     "useAs": [
@@ -175,7 +175,7 @@
     ]
   },
   {
-    "id": 319,
+    "id": 531,
     "name": "bevy_audio::audio::PlaybackMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -188,7 +188,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 75,
+    "id": 144,
     "name": "bevy_audio::audio::PlaybackSettings",
     "type": "class",
     "useAs": [
@@ -238,7 +238,7 @@
     ]
   },
   {
-    "id": 108,
+    "id": 216,
     "name": "bevy_audio::audio::SpatialListener",
     "type": "class",
     "useAs": [
@@ -270,7 +270,7 @@
     ]
   },
   {
-    "id": 328,
+    "id": 363,
     "name": "bevy_audio::audio::SpatialScale",
     "type": "class",
     "useAs": [
@@ -292,7 +292,7 @@
     ]
   },
   {
-    "id": 230,
+    "id": 143,
     "name": "bevy_audio::volume::GlobalVolume",
     "type": "class",
     "useAs": [
@@ -310,7 +310,7 @@
     ]
   },
   {
-    "id": 324,
+    "id": 530,
     "name": "bevy_audio::volume::Volume",
     "type": "class",
     "useAs": [
@@ -340,7 +340,7 @@
     ]
   },
   {
-    "id": 321,
+    "id": 527,
     "name": "bevy_audio::volume::Volume:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -351,7 +351,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 323,
+    "id": 529,
     "name": "bevy_audio::volume::Volume::Decibels",
     "type": "class",
     "useAs": [
@@ -368,7 +368,7 @@
     ]
   },
   {
-    "id": 322,
+    "id": 528,
     "name": "bevy_audio::volume::Volume::Linear",
     "type": "class",
     "useAs": [
@@ -402,7 +402,7 @@
     ]
   },
   {
-    "id": 197,
+    "id": 207,
     "name": "bevy_core_pipeline::bloom::settings::Bloom",
     "type": "class",
     "useAs": [
@@ -463,7 +463,7 @@
     ]
   },
   {
-    "id": 600,
+    "id": 654,
     "name": "bevy_core_pipeline::bloom::settings::BloomCompositeMode",
     "type": "class",
     "useAs": [
@@ -481,7 +481,7 @@
     ]
   },
   {
-    "id": 599,
+    "id": 653,
     "name": "bevy_core_pipeline::bloom::settings::BloomCompositeMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -492,7 +492,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 598,
+    "id": 652,
     "name": "bevy_core_pipeline::bloom::settings::BloomPrefilter",
     "type": "class",
     "useAs": [
@@ -514,7 +514,7 @@
     ]
   },
   {
-    "id": 173,
+    "id": 114,
     "name": "bevy_core_pipeline::contrast_adaptive_sharpening::ContrastAdaptiveSharpening",
     "type": "class",
     "useAs": [
@@ -541,7 +541,7 @@
     ]
   },
   {
-    "id": 72,
+    "id": 194,
     "name": "bevy_core_pipeline::core_2d::camera_2d::Camera2d",
     "type": "class",
     "useAs": [
@@ -552,7 +552,7 @@
     "members": []
   },
   {
-    "id": 223,
+    "id": 137,
     "name": "bevy_core_pipeline::core_3d::camera_3d::Camera3d",
     "type": "class",
     "useAs": [
@@ -589,7 +589,7 @@
     ]
   },
   {
-    "id": 652,
+    "id": 485,
     "name": "bevy_core_pipeline::core_3d::camera_3d::Camera3dDepthLoadOp",
     "type": "class",
     "useAs": [
@@ -613,7 +613,7 @@
     ]
   },
   {
-    "id": 650,
+    "id": 483,
     "name": "bevy_core_pipeline::core_3d::camera_3d::Camera3dDepthLoadOp:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -624,7 +624,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 651,
+    "id": 484,
     "name": "bevy_core_pipeline::core_3d::camera_3d::Camera3dDepthLoadOp::Clear",
     "type": "class",
     "useAs": [
@@ -641,7 +641,7 @@
     ]
   },
   {
-    "id": 653,
+    "id": 486,
     "name": "bevy_core_pipeline::core_3d::camera_3d::Camera3dDepthTextureUsage",
     "type": "class",
     "useAs": [
@@ -658,7 +658,7 @@
     ]
   },
   {
-    "id": 204,
+    "id": 210,
     "name": "bevy_core_pipeline::core_3d::camera_3d::ScreenSpaceTransmissionQuality",
     "type": "class",
     "useAs": [
@@ -676,7 +676,7 @@
     ]
   },
   {
-    "id": 203,
+    "id": 209,
     "name": "bevy_core_pipeline::core_3d::camera_3d::ScreenSpaceTransmissionQuality:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -689,7 +689,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 146,
+    "id": 138,
     "name": "bevy_core_pipeline::dof::DepthOfField",
     "type": "class",
     "useAs": [
@@ -732,7 +732,7 @@
     ]
   },
   {
-    "id": 490,
+    "id": 488,
     "name": "bevy_core_pipeline::dof::DepthOfFieldMode",
     "type": "class",
     "useAs": [
@@ -750,7 +750,7 @@
     ]
   },
   {
-    "id": 489,
+    "id": 487,
     "name": "bevy_core_pipeline::dof::DepthOfFieldMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -761,7 +761,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 50,
+    "id": 8,
     "name": "bevy_core_pipeline::fxaa::Fxaa",
     "type": "class",
     "useAs": [
@@ -790,7 +790,7 @@
     ]
   },
   {
-    "id": 291,
+    "id": 273,
     "name": "bevy_core_pipeline::fxaa::Sensitivity",
     "type": "class",
     "useAs": [
@@ -808,7 +808,7 @@
     ]
   },
   {
-    "id": 290,
+    "id": 272,
     "name": "bevy_core_pipeline::fxaa::Sensitivity:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -822,7 +822,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 29,
+    "id": 44,
     "name": "bevy_core_pipeline::post_process::ChromaticAberration",
     "type": "class",
     "useAs": [
@@ -849,7 +849,7 @@
     ]
   },
   {
-    "id": 222,
+    "id": 157,
     "name": "bevy_core_pipeline::prepass::DeferredPrepass",
     "type": "class",
     "useAs": [
@@ -860,7 +860,7 @@
     "members": []
   },
   {
-    "id": 172,
+    "id": 199,
     "name": "bevy_core_pipeline::prepass::DepthPrepass",
     "type": "class",
     "useAs": [
@@ -871,7 +871,7 @@
     "members": []
   },
   {
-    "id": 12,
+    "id": 232,
     "name": "bevy_core_pipeline::prepass::MotionVectorPrepass",
     "type": "class",
     "useAs": [
@@ -882,7 +882,7 @@
     "members": []
   },
   {
-    "id": 97,
+    "id": 24,
     "name": "bevy_core_pipeline::prepass::NormalPrepass",
     "type": "class",
     "useAs": [
@@ -893,7 +893,7 @@
     "members": []
   },
   {
-    "id": 216,
+    "id": 38,
     "name": "bevy_core_pipeline::skybox::Skybox",
     "type": "class",
     "useAs": [
@@ -926,7 +926,7 @@
     ]
   },
   {
-    "id": 67,
+    "id": 64,
     "name": "bevy_core_pipeline::smaa::Smaa",
     "type": "class",
     "useAs": [
@@ -944,7 +944,7 @@
     ]
   },
   {
-    "id": 318,
+    "id": 379,
     "name": "bevy_core_pipeline::smaa::SmaaPreset",
     "type": "class",
     "useAs": [
@@ -962,7 +962,7 @@
     ]
   },
   {
-    "id": 317,
+    "id": 378,
     "name": "bevy_core_pipeline::smaa::SmaaPreset:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -975,7 +975,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 116,
+    "id": 182,
     "name": "bevy_core_pipeline::tonemapping::DebandDither",
     "type": "class",
     "useAs": [
@@ -993,7 +993,7 @@
     ]
   },
   {
-    "id": 115,
+    "id": 181,
     "name": "bevy_core_pipeline::tonemapping::DebandDither:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -1004,7 +1004,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 59,
+    "id": 161,
     "name": "bevy_core_pipeline::tonemapping::Tonemapping",
     "type": "class",
     "useAs": [
@@ -1022,7 +1022,7 @@
     ]
   },
   {
-    "id": 58,
+    "id": 160,
     "name": "bevy_core_pipeline::tonemapping::Tonemapping:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -1039,7 +1039,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 117,
+    "id": 93,
     "name": "bevy_ecs::hierarchy::ChildOf",
     "type": "class",
     "useAs": [
@@ -1056,7 +1056,7 @@
     ]
   },
   {
-    "id": 98,
+    "id": 153,
     "name": "bevy_ecs::name::Name",
     "type": "class",
     "useAs": [
@@ -1087,7 +1087,7 @@
     "members": []
   },
   {
-    "id": 498,
+    "id": 539,
     "name": "bevy_ecs_tiled::tiled::event::MapCreated",
     "type": "class",
     "useAs": [
@@ -1098,7 +1098,7 @@
     "members": []
   },
   {
-    "id": 339,
+    "id": 637,
     "name": "bevy_ecs_tiled::tiled::event::ObjectCreated",
     "type": "class",
     "useAs": [
@@ -1109,7 +1109,7 @@
     "members": []
   },
   {
-    "id": 601,
+    "id": 237,
     "name": "bevy_ecs_tiled::tiled::event::TileCreated",
     "type": "class",
     "useAs": [
@@ -1120,7 +1120,7 @@
     "members": []
   },
   {
-    "id": 233,
+    "id": 231,
     "name": "bevy_ecs_tiled::tiled::event::TiledEvent<bevy_ecs_tiled::tiled::event::LayerCreated>",
     "type": "class",
     "useAs": [
@@ -1179,7 +1179,7 @@
     ]
   },
   {
-    "id": 157,
+    "id": 155,
     "name": "bevy_ecs_tiled::tiled::event::TiledEvent<bevy_ecs_tiled::tiled::event::MapCreated>",
     "type": "class",
     "useAs": [
@@ -1238,7 +1238,7 @@
     ]
   },
   {
-    "id": 83,
+    "id": 206,
     "name": "bevy_ecs_tiled::tiled::event::TiledEvent<bevy_ecs_tiled::tiled::event::ObjectCreated>",
     "type": "class",
     "useAs": [
@@ -1297,7 +1297,7 @@
     ]
   },
   {
-    "id": 205,
+    "id": 3,
     "name": "bevy_ecs_tiled::tiled::event::TiledEvent<bevy_ecs_tiled::tiled::event::TileCreated>",
     "type": "class",
     "useAs": [
@@ -1356,7 +1356,7 @@
     ]
   },
   {
-    "id": 144,
+    "id": 74,
     "name": "bevy_ecs_tiled::tiled::event::TiledEvent<bevy_ecs_tiled::tiled::event::TilemapCreated>",
     "type": "class",
     "useAs": [
@@ -1415,7 +1415,7 @@
     ]
   },
   {
-    "id": 183,
+    "id": 174,
     "name": "bevy_ecs_tiled::tiled::event::TiledEvent<bevy_ecs_tiled::tiled::event::WorldCreated>",
     "type": "class",
     "useAs": [
@@ -1474,7 +1474,7 @@
     ]
   },
   {
-    "id": 474,
+    "id": 384,
     "name": "bevy_ecs_tiled::tiled::event::TilemapCreated",
     "type": "class",
     "useAs": [
@@ -1485,7 +1485,7 @@
     "members": []
   },
   {
-    "id": 578,
+    "id": 564,
     "name": "bevy_ecs_tiled::tiled::event::WorldCreated",
     "type": "class",
     "useAs": [
@@ -1496,7 +1496,7 @@
     "members": []
   },
   {
-    "id": 215,
+    "id": 36,
     "name": "bevy_ecs_tiled::tiled::image::TiledImage",
     "type": "class",
     "useAs": [
@@ -1526,7 +1526,7 @@
     ]
   },
   {
-    "id": 178,
+    "id": 100,
     "name": "bevy_ecs_tiled::tiled::layer::TiledLayer",
     "type": "class",
     "useAs": [
@@ -1544,7 +1544,7 @@
     ]
   },
   {
-    "id": 177,
+    "id": 99,
     "name": "bevy_ecs_tiled::tiled::layer::TiledLayer:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -1557,7 +1557,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 27,
+    "id": 103,
     "name": "bevy_ecs_tiled::tiled::layer::TiledLayerParallax",
     "type": "class",
     "useAs": [
@@ -1585,7 +1585,7 @@
     ]
   },
   {
-    "id": 180,
+    "id": 18,
     "name": "bevy_ecs_tiled::tiled::layer::TiledParallaxCamera",
     "type": "class",
     "useAs": [
@@ -1596,7 +1596,7 @@
     "members": []
   },
   {
-    "id": 49,
+    "id": 15,
     "name": "bevy_ecs_tiled::tiled::map::RespawnTiledMap",
     "type": "class",
     "useAs": [
@@ -1607,7 +1607,7 @@
     "members": []
   },
   {
-    "id": 79,
+    "id": 135,
     "name": "bevy_ecs_tiled::tiled::map::TiledMap",
     "type": "class",
     "useAs": [
@@ -1624,7 +1624,7 @@
     ]
   },
   {
-    "id": 24,
+    "id": 149,
     "name": "bevy_ecs_tiled::tiled::map::TiledMapImageRepeatMargin",
     "type": "class",
     "useAs": [
@@ -1641,7 +1641,7 @@
     ]
   },
   {
-    "id": 43,
+    "id": 218,
     "name": "bevy_ecs_tiled::tiled::map::TiledMapLayerZOffset",
     "type": "class",
     "useAs": [
@@ -1658,7 +1658,7 @@
     ]
   },
   {
-    "id": 214,
+    "id": 45,
     "name": "bevy_ecs_tiled::tiled::map::TiledMapReference",
     "type": "class",
     "useAs": [
@@ -1675,7 +1675,7 @@
     ]
   },
   {
-    "id": 9,
+    "id": 201,
     "name": "bevy_ecs_tiled::tiled::object::TiledObjectVisualOf",
     "type": "class",
     "useAs": [
@@ -1692,7 +1692,7 @@
     ]
   },
   {
-    "id": 25,
+    "id": 192,
     "name": "bevy_ecs_tiled::tiled::tile::TiledTile",
     "type": "class",
     "useAs": [
@@ -1703,7 +1703,7 @@
     "members": []
   },
   {
-    "id": 126,
+    "id": 228,
     "name": "bevy_ecs_tiled::tiled::tile::TiledTilemap",
     "type": "class",
     "useAs": [
@@ -1714,7 +1714,7 @@
     "members": []
   },
   {
-    "id": 127,
+    "id": 66,
     "name": "bevy_ecs_tiled::tiled::world::RespawnTiledWorld",
     "type": "class",
     "useAs": [
@@ -1725,7 +1725,7 @@
     "members": []
   },
   {
-    "id": 54,
+    "id": 4,
     "name": "bevy_ecs_tiled::tiled::world::TiledWorld",
     "type": "class",
     "useAs": [
@@ -1742,7 +1742,7 @@
     ]
   },
   {
-    "id": 208,
+    "id": 88,
     "name": "bevy_ecs_tiled::tiled::world::chunking::TiledWorldChunking",
     "type": "class",
     "useAs": [
@@ -1760,7 +1760,7 @@
     ]
   },
   {
-    "id": 202,
+    "id": 115,
     "name": "bevy_ecs_tilemap::FrustumCulling",
     "type": "class",
     "useAs": [
@@ -1777,7 +1777,7 @@
     ]
   },
   {
-    "id": 48,
+    "id": 97,
     "name": "bevy_ecs_tilemap::anchor::TilemapAnchor",
     "type": "class",
     "useAs": [
@@ -1801,7 +1801,7 @@
     ]
   },
   {
-    "id": 46,
+    "id": 95,
     "name": "bevy_ecs_tilemap::anchor::TilemapAnchor:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -1821,7 +1821,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 47,
+    "id": 96,
     "name": "bevy_ecs_tilemap::anchor::TilemapAnchor::Custom",
     "type": "class",
     "useAs": [
@@ -1839,7 +1839,7 @@
     ]
   },
   {
-    "id": 466,
+    "id": 598,
     "name": "bevy_ecs_tilemap::map::HexCoordSystem",
     "type": "class",
     "useAs": [
@@ -1857,7 +1857,7 @@
     ]
   },
   {
-    "id": 465,
+    "id": 597,
     "name": "bevy_ecs_tilemap::map::HexCoordSystem:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -1872,7 +1872,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 468,
+    "id": 600,
     "name": "bevy_ecs_tilemap::map::IsoCoordSystem",
     "type": "class",
     "useAs": [
@@ -1890,7 +1890,7 @@
     ]
   },
   {
-    "id": 467,
+    "id": 599,
     "name": "bevy_ecs_tilemap::map::IsoCoordSystem:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -1901,7 +1901,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 109,
+    "id": 139,
     "name": "bevy_ecs_tilemap::map::TilemapGridSize",
     "type": "class",
     "useAs": [
@@ -1923,7 +1923,7 @@
     ]
   },
   {
-    "id": 199,
+    "id": 26,
     "name": "bevy_ecs_tilemap::map::TilemapId",
     "type": "class",
     "useAs": [
@@ -1940,7 +1940,7 @@
     ]
   },
   {
-    "id": 92,
+    "id": 87,
     "name": "bevy_ecs_tilemap::map::TilemapSize",
     "type": "class",
     "useAs": [
@@ -1962,7 +1962,7 @@
     ]
   },
   {
-    "id": 194,
+    "id": 230,
     "name": "bevy_ecs_tilemap::map::TilemapSpacing",
     "type": "class",
     "useAs": [
@@ -1984,7 +1984,7 @@
     ]
   },
   {
-    "id": 235,
+    "id": 2,
     "name": "bevy_ecs_tilemap::map::TilemapTextureSize",
     "type": "class",
     "useAs": [
@@ -2006,7 +2006,7 @@
     ]
   },
   {
-    "id": 231,
+    "id": 129,
     "name": "bevy_ecs_tilemap::map::TilemapTileSize",
     "type": "class",
     "useAs": [
@@ -2028,7 +2028,7 @@
     ]
   },
   {
-    "id": 141,
+    "id": 191,
     "name": "bevy_ecs_tilemap::map::TilemapType",
     "type": "class",
     "useAs": [
@@ -2058,7 +2058,7 @@
     ]
   },
   {
-    "id": 138,
+    "id": 188,
     "name": "bevy_ecs_tilemap::map::TilemapType:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -2070,7 +2070,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 139,
+    "id": 189,
     "name": "bevy_ecs_tilemap::map::TilemapType::Hexagon",
     "type": "class",
     "useAs": [
@@ -2088,7 +2088,7 @@
     ]
   },
   {
-    "id": 140,
+    "id": 190,
     "name": "bevy_ecs_tilemap::map::TilemapType::Isometric",
     "type": "class",
     "useAs": [
@@ -2106,7 +2106,7 @@
     ]
   },
   {
-    "id": 201,
+    "id": 122,
     "name": "bevy_ecs_tilemap::tiles::TileColor",
     "type": "class",
     "useAs": [
@@ -2123,7 +2123,7 @@
     ]
   },
   {
-    "id": 23,
+    "id": 101,
     "name": "bevy_ecs_tilemap::tiles::TileFlip",
     "type": "class",
     "useAs": [
@@ -2150,7 +2150,7 @@
     ]
   },
   {
-    "id": 170,
+    "id": 227,
     "name": "bevy_ecs_tilemap::tiles::TilePos",
     "type": "class",
     "useAs": [
@@ -2172,7 +2172,7 @@
     ]
   },
   {
-    "id": 8,
+    "id": 217,
     "name": "bevy_ecs_tilemap::tiles::TilePosOld",
     "type": "class",
     "useAs": [
@@ -2190,7 +2190,7 @@
     ]
   },
   {
-    "id": 31,
+    "id": 52,
     "name": "bevy_ecs_tilemap::tiles::TileTextureIndex",
     "type": "class",
     "useAs": [
@@ -2207,7 +2207,7 @@
     ]
   },
   {
-    "id": 125,
+    "id": 233,
     "name": "bevy_ecs_tilemap::tiles::TileVisible",
     "type": "class",
     "useAs": [
@@ -2224,7 +2224,7 @@
     ]
   },
   {
-    "id": 39,
+    "id": 136,
     "name": "bevy_gizmos::config::GizmoConfigStore",
     "type": "class",
     "useAs": [
@@ -2235,7 +2235,7 @@
     "members": []
   },
   {
-    "id": 34,
+    "id": 63,
     "name": "bevy_gltf::assets::GltfExtras",
     "type": "class",
     "useAs": [
@@ -2252,7 +2252,7 @@
     ]
   },
   {
-    "id": 104,
+    "id": 27,
     "name": "bevy_gltf::assets::GltfMaterialExtras",
     "type": "class",
     "useAs": [
@@ -2269,7 +2269,7 @@
     ]
   },
   {
-    "id": 120,
+    "id": 89,
     "name": "bevy_gltf::assets::GltfMaterialName",
     "type": "class",
     "useAs": [
@@ -2286,7 +2286,7 @@
     ]
   },
   {
-    "id": 195,
+    "id": 19,
     "name": "bevy_gltf::assets::GltfMeshExtras",
     "type": "class",
     "useAs": [
@@ -2320,7 +2320,7 @@
     ]
   },
   {
-    "id": 529,
+    "id": 471,
     "name": "bevy_image::texture_atlas::TextureAtlas",
     "type": "class",
     "useAs": [
@@ -2342,7 +2342,7 @@
     ]
   },
   {
-    "id": 55,
+    "id": 5,
     "name": "bevy_input::mouse::AccumulatedMouseMotion",
     "type": "class",
     "useAs": [
@@ -2363,7 +2363,7 @@
     ]
   },
   {
-    "id": 52,
+    "id": 104,
     "name": "bevy_input::mouse::AccumulatedMouseScroll",
     "type": "class",
     "useAs": [
@@ -2390,7 +2390,7 @@
     ]
   },
   {
-    "id": 296,
+    "id": 431,
     "name": "bevy_input::mouse::MouseScrollUnit",
     "type": "class",
     "useAs": [
@@ -2408,7 +2408,7 @@
     ]
   },
   {
-    "id": 295,
+    "id": 430,
     "name": "bevy_input::mouse::MouseScrollUnit:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -2419,7 +2419,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 451,
+    "id": 342,
     "name": "bevy_math::compass::CompassOctant",
     "type": "class",
     "useAs": [
@@ -2437,7 +2437,7 @@
     ]
   },
   {
-    "id": 450,
+    "id": 341,
     "name": "bevy_math::compass::CompassOctant:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -2454,7 +2454,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 392,
+    "id": 627,
     "name": "bevy_math::float_ord::FloatOrd",
     "type": "class",
     "useAs": [
@@ -2471,7 +2471,7 @@
     ]
   },
   {
-    "id": 302,
+    "id": 380,
     "name": "bevy_math::rects::rect::Rect",
     "type": "class",
     "useAs": [
@@ -2501,7 +2501,7 @@
     ]
   },
   {
-    "id": 565,
+    "id": 477,
     "name": "bevy_math::rects::urect::URect",
     "type": "class",
     "useAs": [
@@ -2531,7 +2531,7 @@
     ]
   },
   {
-    "id": 91,
+    "id": 198,
     "name": "bevy_pbr::cluster::ClusterConfig",
     "type": "class",
     "useAs": [
@@ -2561,7 +2561,7 @@
     ]
   },
   {
-    "id": 88,
+    "id": 195,
     "name": "bevy_pbr::cluster::ClusterConfig:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -2574,7 +2574,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 90,
+    "id": 197,
     "name": "bevy_pbr::cluster::ClusterConfig::FixedZ",
     "type": "class",
     "useAs": [
@@ -2607,7 +2607,7 @@
     ]
   },
   {
-    "id": 89,
+    "id": 196,
     "name": "bevy_pbr::cluster::ClusterConfig::XYZ",
     "type": "class",
     "useAs": [
@@ -2636,7 +2636,7 @@
     ]
   },
   {
-    "id": 366,
+    "id": 605,
     "name": "bevy_pbr::cluster::ClusterFarZMode",
     "type": "class",
     "useAs": [
@@ -2660,7 +2660,7 @@
     ]
   },
   {
-    "id": 364,
+    "id": 603,
     "name": "bevy_pbr::cluster::ClusterFarZMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -2671,7 +2671,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 365,
+    "id": 604,
     "name": "bevy_pbr::cluster::ClusterFarZMode::Constant",
     "type": "class",
     "useAs": [
@@ -2688,7 +2688,7 @@
     ]
   },
   {
-    "id": 363,
+    "id": 602,
     "name": "bevy_pbr::cluster::ClusterZConfig",
     "type": "class",
     "useAs": [
@@ -2711,7 +2711,7 @@
     ]
   },
   {
-    "id": 171,
+    "id": 225,
     "name": "bevy_pbr::components::CascadesVisibleEntities",
     "type": "class",
     "useAs": [
@@ -2722,7 +2722,7 @@
     "members": []
   },
   {
-    "id": 134,
+    "id": 51,
     "name": "bevy_pbr::components::CubemapVisibleEntities",
     "type": "class",
     "useAs": [
@@ -2733,7 +2733,7 @@
     "members": []
   },
   {
-    "id": 99,
+    "id": 79,
     "name": "bevy_pbr::components::VisibleMeshEntities",
     "type": "class",
     "useAs": [
@@ -2744,7 +2744,7 @@
     "members": []
   },
   {
-    "id": 19,
+    "id": 6,
     "name": "bevy_pbr::decal::clustered::ClusteredDecal",
     "type": "class",
     "useAs": [
@@ -2766,7 +2766,7 @@
     ]
   },
   {
-    "id": 182,
+    "id": 107,
     "name": "bevy_pbr::fog::DistanceFog",
     "type": "class",
     "useAs": [
@@ -2799,7 +2799,7 @@
     ]
   },
   {
-    "id": 577,
+    "id": 437,
     "name": "bevy_pbr::fog::FogFalloff",
     "type": "class",
     "useAs": [
@@ -2841,7 +2841,7 @@
     ]
   },
   {
-    "id": 572,
+    "id": 432,
     "name": "bevy_pbr::fog::FogFalloff:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -2854,7 +2854,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 576,
+    "id": 436,
     "name": "bevy_pbr::fog::FogFalloff::Atmospheric",
     "type": "class",
     "useAs": [
@@ -2878,7 +2878,7 @@
     ]
   },
   {
-    "id": 574,
+    "id": 434,
     "name": "bevy_pbr::fog::FogFalloff::Exponential",
     "type": "class",
     "useAs": [
@@ -2895,7 +2895,7 @@
     ]
   },
   {
-    "id": 575,
+    "id": 435,
     "name": "bevy_pbr::fog::FogFalloff::ExponentialSquared",
     "type": "class",
     "useAs": [
@@ -2912,7 +2912,7 @@
     ]
   },
   {
-    "id": 573,
+    "id": 433,
     "name": "bevy_pbr::fog::FogFalloff::Linear",
     "type": "class",
     "useAs": [
@@ -2934,7 +2934,7 @@
     ]
   },
   {
-    "id": 78,
+    "id": 67,
     "name": "bevy_pbr::light::DirectionalLightShadowMap",
     "type": "class",
     "useAs": [
@@ -2951,7 +2951,7 @@
     ]
   },
   {
-    "id": 80,
+    "id": 70,
     "name": "bevy_pbr::light::NotShadowCaster",
     "type": "class",
     "useAs": [
@@ -2962,7 +2962,7 @@
     "members": []
   },
   {
-    "id": 133,
+    "id": 125,
     "name": "bevy_pbr::light::NotShadowReceiver",
     "type": "class",
     "useAs": [
@@ -2973,7 +2973,7 @@
     "members": []
   },
   {
-    "id": 73,
+    "id": 163,
     "name": "bevy_pbr::light::PointLightShadowMap",
     "type": "class",
     "useAs": [
@@ -2990,7 +2990,7 @@
     ]
   },
   {
-    "id": 148,
+    "id": 128,
     "name": "bevy_pbr::light::ShadowFilteringMethod",
     "type": "class",
     "useAs": [
@@ -3008,7 +3008,7 @@
     ]
   },
   {
-    "id": 147,
+    "id": 127,
     "name": "bevy_pbr::light::ShadowFilteringMethod:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -3020,7 +3020,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 36,
+    "id": 176,
     "name": "bevy_pbr::light::ambient_light::AmbientLight",
     "type": "class",
     "useAs": [
@@ -3047,7 +3047,7 @@
     ]
   },
   {
-    "id": 38,
+    "id": 1,
     "name": "bevy_pbr::light::directional_light::DirectionalLight",
     "type": "class",
     "useAs": [
@@ -3089,7 +3089,7 @@
     ]
   },
   {
-    "id": 102,
+    "id": 226,
     "name": "bevy_pbr::light::point_light::PointLight",
     "type": "class",
     "useAs": [
@@ -3146,7 +3146,7 @@
     ]
   },
   {
-    "id": 1,
+    "id": 32,
     "name": "bevy_pbr::light::spot_light::SpotLight",
     "type": "class",
     "useAs": [
@@ -3213,7 +3213,7 @@
     ]
   },
   {
-    "id": 136,
+    "id": 211,
     "name": "bevy_pbr::light_probe::LightProbe",
     "type": "class",
     "useAs": [
@@ -3224,7 +3224,7 @@
     "members": []
   },
   {
-    "id": 7,
+    "id": 119,
     "name": "bevy_pbr::light_probe::environment_map::EnvironmentMapLight",
     "type": "class",
     "useAs": [
@@ -3267,7 +3267,7 @@
     ]
   },
   {
-    "id": 142,
+    "id": 164,
     "name": "bevy_pbr::light_probe::irradiance_volume::IrradianceVolume",
     "type": "class",
     "useAs": [
@@ -3294,7 +3294,7 @@
     ]
   },
   {
-    "id": 156,
+    "id": 60,
     "name": "bevy_pbr::material::DefaultOpaqueRendererMethod",
     "type": "class",
     "useAs": [
@@ -3312,7 +3312,7 @@
     ]
   },
   {
-    "id": 497,
+    "id": 373,
     "name": "bevy_pbr::material::OpaqueRendererMethod",
     "type": "class",
     "useAs": [
@@ -3330,7 +3330,7 @@
     ]
   },
   {
-    "id": 496,
+    "id": 372,
     "name": "bevy_pbr::material::OpaqueRendererMethod:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -3342,7 +3342,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 149,
+    "id": 13,
     "name": "bevy_pbr::mesh_material::MeshMaterial3d<bevy_pbr::extended_material::ExtendedMaterial<bevy_pbr::pbr_material::StandardMaterial, bevy_pbr::decal::forward::ForwardDecalMaterialExt>>",
     "type": "class",
     "useAs": [
@@ -3359,7 +3359,7 @@
     ]
   },
   {
-    "id": 176,
+    "id": 78,
     "name": "bevy_pbr::mesh_material::MeshMaterial3d<bevy_pbr::pbr_material::StandardMaterial>",
     "type": "class",
     "useAs": [
@@ -3376,7 +3376,7 @@
     ]
   },
   {
-    "id": 191,
+    "id": 178,
     "name": "bevy_pbr::ssao::ScreenSpaceAmbientOcclusion",
     "type": "class",
     "useAs": [
@@ -3399,7 +3399,7 @@
     ]
   },
   {
-    "id": 597,
+    "id": 581,
     "name": "bevy_pbr::ssao::ScreenSpaceAmbientOcclusionQualityLevel",
     "type": "class",
     "useAs": [
@@ -3423,7 +3423,7 @@
     ]
   },
   {
-    "id": 595,
+    "id": 579,
     "name": "bevy_pbr::ssao::ScreenSpaceAmbientOcclusionQualityLevel:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -3437,7 +3437,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 596,
+    "id": 580,
     "name": "bevy_pbr::ssao::ScreenSpaceAmbientOcclusionQualityLevel::Custom",
     "type": "class",
     "useAs": [
@@ -3459,7 +3459,7 @@
     ]
   },
   {
-    "id": 84,
+    "id": 205,
     "name": "bevy_pbr::ssr::ScreenSpaceReflections",
     "type": "class",
     "useAs": [
@@ -3501,7 +3501,7 @@
     ]
   },
   {
-    "id": 95,
+    "id": 235,
     "name": "bevy_pbr::volumetric_fog::VolumetricFog",
     "type": "class",
     "useAs": [
@@ -3533,7 +3533,7 @@
     ]
   },
   {
-    "id": 30,
+    "id": 14,
     "name": "bevy_pbr::volumetric_fog::VolumetricLight",
     "type": "class",
     "useAs": [
@@ -3544,7 +3544,7 @@
     "members": []
   },
   {
-    "id": 65,
+    "id": 106,
     "name": "bevy_picking::Pickable",
     "type": "class",
     "useAs": [
@@ -3566,7 +3566,7 @@
     ]
   },
   {
-    "id": 179,
+    "id": 117,
     "name": "bevy_picking::PickingPlugin",
     "type": "class",
     "useAs": [
@@ -3598,7 +3598,7 @@
     ]
   },
   {
-    "id": 114,
+    "id": 12,
     "name": "bevy_picking::hover::PickingInteraction",
     "type": "class",
     "useAs": [
@@ -3616,7 +3616,7 @@
     ]
   },
   {
-    "id": 113,
+    "id": 11,
     "name": "bevy_picking::hover::PickingInteraction:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -3628,7 +3628,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 169,
+    "id": 208,
     "name": "bevy_picking::input::PointerInputPlugin",
     "type": "class",
     "useAs": [
@@ -3650,7 +3650,7 @@
     ]
   },
   {
-    "id": 86,
+    "id": 37,
     "name": "bevy_picking::pointer::PointerLocation",
     "type": "class",
     "useAs": [
@@ -3661,7 +3661,7 @@
     "members": []
   },
   {
-    "id": 154,
+    "id": 168,
     "name": "bevy_picking::pointer::PointerPress",
     "type": "class",
     "useAs": [
@@ -3688,7 +3688,7 @@
     ]
   },
   {
-    "id": 105,
+    "id": 200,
     "name": "bevy_render::camera::camera::Camera",
     "type": "class",
     "useAs": [
@@ -3744,7 +3744,7 @@
     ]
   },
   {
-    "id": 389,
+    "id": 624,
     "name": "bevy_render::camera::camera::ImageRenderTarget",
     "type": "class",
     "useAs": [
@@ -3767,7 +3767,7 @@
     ]
   },
   {
-    "id": 40,
+    "id": 7,
     "name": "bevy_render::camera::camera::MipBias",
     "type": "class",
     "useAs": [
@@ -3784,7 +3784,7 @@
     ]
   },
   {
-    "id": 378,
+    "id": 613,
     "name": "bevy_render::camera::camera::RenderTarget",
     "type": "class",
     "useAs": [
@@ -3820,7 +3820,7 @@
     ]
   },
   {
-    "id": 374,
+    "id": 609,
     "name": "bevy_render::camera::camera::RenderTarget:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -3832,7 +3832,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 376,
+    "id": 611,
     "name": "bevy_render::camera::camera::RenderTarget::Image",
     "type": "class",
     "useAs": [
@@ -3850,7 +3850,7 @@
     ]
   },
   {
-    "id": 377,
+    "id": 612,
     "name": "bevy_render::camera::camera::RenderTarget::TextureView",
     "type": "class",
     "useAs": [
@@ -3868,7 +3868,7 @@
     ]
   },
   {
-    "id": 375,
+    "id": 610,
     "name": "bevy_render::camera::camera::RenderTarget::Window",
     "type": "class",
     "useAs": [
@@ -3886,7 +3886,7 @@
     ]
   },
   {
-    "id": 396,
+    "id": 631,
     "name": "bevy_render::camera::camera::SubCameraView",
     "type": "class",
     "useAs": [
@@ -3925,7 +3925,7 @@
     ]
   },
   {
-    "id": 174,
+    "id": 173,
     "name": "bevy_render::camera::camera::TemporalJitter",
     "type": "class",
     "useAs": [
@@ -3946,7 +3946,7 @@
     ]
   },
   {
-    "id": 119,
+    "id": 90,
     "name": "bevy_render::camera::clear_color::ClearColor",
     "type": "class",
     "useAs": [
@@ -3963,7 +3963,7 @@
     ]
   },
   {
-    "id": 381,
+    "id": 616,
     "name": "bevy_render::camera::clear_color::ClearColorConfig",
     "type": "class",
     "useAs": [
@@ -3987,7 +3987,7 @@
     ]
   },
   {
-    "id": 379,
+    "id": 614,
     "name": "bevy_render::camera::clear_color::ClearColorConfig:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -3999,7 +3999,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 380,
+    "id": 615,
     "name": "bevy_render::camera::clear_color::ClearColorConfig::Custom",
     "type": "class",
     "useAs": [
@@ -4016,7 +4016,7 @@
     ]
   },
   {
-    "id": 64,
+    "id": 83,
     "name": "bevy_render::camera::manual_texture_view::ManualTextureViewHandle",
     "type": "class",
     "useAs": [
@@ -4033,7 +4033,7 @@
     ]
   },
   {
-    "id": 642,
+    "id": 589,
     "name": "bevy_render::camera::projection::CustomProjection",
     "type": "class",
     "useAs": [
@@ -4044,7 +4044,7 @@
     "members": []
   },
   {
-    "id": 641,
+    "id": 588,
     "name": "bevy_render::camera::projection::OrthographicProjection",
     "type": "class",
     "useAs": [
@@ -4089,7 +4089,7 @@
     ]
   },
   {
-    "id": 640,
+    "id": 587,
     "name": "bevy_render::camera::projection::PerspectiveProjection",
     "type": "class",
     "useAs": [
@@ -4121,7 +4121,7 @@
     ]
   },
   {
-    "id": 221,
+    "id": 187,
     "name": "bevy_render::camera::projection::Projection",
     "type": "class",
     "useAs": [
@@ -4157,7 +4157,7 @@
     ]
   },
   {
-    "id": 217,
+    "id": 183,
     "name": "bevy_render::camera::projection::Projection:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -4169,7 +4169,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 220,
+    "id": 186,
     "name": "bevy_render::camera::projection::Projection::Custom",
     "type": "class",
     "useAs": [
@@ -4187,7 +4187,7 @@
     ]
   },
   {
-    "id": 219,
+    "id": 185,
     "name": "bevy_render::camera::projection::Projection::Orthographic",
     "type": "class",
     "useAs": [
@@ -4205,7 +4205,7 @@
     ]
   },
   {
-    "id": 218,
+    "id": 184,
     "name": "bevy_render::camera::projection::Projection::Perspective",
     "type": "class",
     "useAs": [
@@ -4223,7 +4223,7 @@
     ]
   },
   {
-    "id": 649,
+    "id": 596,
     "name": "bevy_render::camera::projection::ScalingMode",
     "type": "class",
     "useAs": [
@@ -4271,7 +4271,7 @@
     ]
   },
   {
-    "id": 643,
+    "id": 590,
     "name": "bevy_render::camera::projection::ScalingMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -4286,7 +4286,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 646,
+    "id": 593,
     "name": "bevy_render::camera::projection::ScalingMode::AutoMax",
     "type": "class",
     "useAs": [
@@ -4308,7 +4308,7 @@
     ]
   },
   {
-    "id": 645,
+    "id": 592,
     "name": "bevy_render::camera::projection::ScalingMode::AutoMin",
     "type": "class",
     "useAs": [
@@ -4330,7 +4330,7 @@
     ]
   },
   {
-    "id": 644,
+    "id": 591,
     "name": "bevy_render::camera::projection::ScalingMode::Fixed",
     "type": "class",
     "useAs": [
@@ -4352,7 +4352,7 @@
     ]
   },
   {
-    "id": 648,
+    "id": 595,
     "name": "bevy_render::camera::projection::ScalingMode::FixedHorizontal",
     "type": "class",
     "useAs": [
@@ -4369,7 +4369,7 @@
     ]
   },
   {
-    "id": 647,
+    "id": 594,
     "name": "bevy_render::camera::projection::ScalingMode::FixedVertical",
     "type": "class",
     "useAs": [
@@ -4386,7 +4386,7 @@
     ]
   },
   {
-    "id": 106,
+    "id": 84,
     "name": "bevy_render::experimental::occlusion_culling::OcclusionCulling",
     "type": "class",
     "useAs": [
@@ -4397,7 +4397,7 @@
     "members": []
   },
   {
-    "id": 100,
+    "id": 105,
     "name": "bevy_render::globals::GlobalsUniform",
     "type": "class",
     "useAs": [
@@ -4424,7 +4424,7 @@
     ]
   },
   {
-    "id": 61,
+    "id": 59,
     "name": "bevy_render::mesh::components::Mesh2d",
     "type": "class",
     "useAs": [
@@ -4441,7 +4441,7 @@
     ]
   },
   {
-    "id": 62,
+    "id": 34,
     "name": "bevy_render::mesh::components::Mesh3d",
     "type": "class",
     "useAs": [
@@ -4458,7 +4458,7 @@
     ]
   },
   {
-    "id": 122,
+    "id": 151,
     "name": "bevy_render::primitives::Aabb",
     "type": "class",
     "useAs": [
@@ -4490,7 +4490,7 @@
     ]
   },
   {
-    "id": 41,
+    "id": 28,
     "name": "bevy_render::primitives::CascadesFrusta",
     "type": "class",
     "useAs": [
@@ -4501,7 +4501,7 @@
     "members": []
   },
   {
-    "id": 81,
+    "id": 116,
     "name": "bevy_render::primitives::CubemapFrusta",
     "type": "class",
     "useAs": [
@@ -4512,7 +4512,7 @@
     "members": []
   },
   {
-    "id": 103,
+    "id": 193,
     "name": "bevy_render::primitives::Frustum",
     "type": "class",
     "useAs": [
@@ -4523,7 +4523,7 @@
     "members": []
   },
   {
-    "id": 137,
+    "id": 71,
     "name": "bevy_render::sync_world::SyncToRenderWorld",
     "type": "class",
     "useAs": [
@@ -4534,7 +4534,7 @@
     "members": []
   },
   {
-    "id": 594,
+    "id": 366,
     "name": "bevy_render::view::ColorGradingSection",
     "type": "class",
     "useAs": [
@@ -4571,7 +4571,7 @@
     ]
   },
   {
-    "id": 193,
+    "id": 49,
     "name": "bevy_render::view::Msaa",
     "type": "class",
     "useAs": [
@@ -4589,7 +4589,7 @@
     ]
   },
   {
-    "id": 192,
+    "id": 48,
     "name": "bevy_render::view::Msaa:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -4602,7 +4602,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 42,
+    "id": 35,
     "name": "bevy_render::view::visibility::InheritedVisibility",
     "type": "class",
     "useAs": [
@@ -4619,7 +4619,7 @@
     ]
   },
   {
-    "id": 96,
+    "id": 126,
     "name": "bevy_render::view::visibility::NoFrustumCulling",
     "type": "class",
     "useAs": [
@@ -4630,7 +4630,7 @@
     "members": []
   },
   {
-    "id": 155,
+    "id": 23,
     "name": "bevy_render::view::visibility::ViewVisibility",
     "type": "class",
     "useAs": [
@@ -4647,7 +4647,7 @@
     ]
   },
   {
-    "id": 207,
+    "id": 30,
     "name": "bevy_render::view::visibility::Visibility",
     "type": "class",
     "useAs": [
@@ -4665,7 +4665,7 @@
     ]
   },
   {
-    "id": 206,
+    "id": 29,
     "name": "bevy_render::view::visibility::Visibility:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -4677,7 +4677,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 107,
+    "id": 17,
     "name": "bevy_render::view::visibility::VisibleEntities",
     "type": "class",
     "useAs": [
@@ -4688,7 +4688,7 @@
     "members": []
   },
   {
-    "id": 209,
+    "id": 203,
     "name": "bevy_render::view::window::screenshot::Screenshot",
     "type": "class",
     "useAs": [
@@ -4706,7 +4706,7 @@
     ]
   },
   {
-    "id": 77,
+    "id": 81,
     "name": "bevy_scene::components::DynamicSceneRoot",
     "type": "class",
     "useAs": [
@@ -4723,7 +4723,7 @@
     ]
   },
   {
-    "id": 135,
+    "id": 130,
     "name": "bevy_scene::components::SceneRoot",
     "type": "class",
     "useAs": [
@@ -4740,7 +4740,7 @@
     ]
   },
   {
-    "id": 10,
+    "id": 98,
     "name": "bevy_sprite::mesh2d::material::MeshMaterial2d<bevy_sprite::mesh2d::color_material::ColorMaterial>",
     "type": "class",
     "useAs": [
@@ -4757,7 +4757,7 @@
     ]
   },
   {
-    "id": 11,
+    "id": 154,
     "name": "bevy_sprite::picking_backend::SpritePickingCamera",
     "type": "class",
     "useAs": [
@@ -4768,7 +4768,7 @@
     "members": []
   },
   {
-    "id": 544,
+    "id": 383,
     "name": "bevy_sprite::picking_backend::SpritePickingMode",
     "type": "class",
     "useAs": [
@@ -4792,7 +4792,7 @@
     ]
   },
   {
-    "id": 542,
+    "id": 381,
     "name": "bevy_sprite::picking_backend::SpritePickingMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -4803,7 +4803,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 543,
+    "id": 382,
     "name": "bevy_sprite::picking_backend::SpritePickingMode::AlphaThreshold",
     "type": "class",
     "useAs": [
@@ -4820,7 +4820,7 @@
     ]
   },
   {
-    "id": 160,
+    "id": 73,
     "name": "bevy_sprite::picking_backend::SpritePickingSettings",
     "type": "class",
     "useAs": [
@@ -4843,7 +4843,7 @@
     ]
   },
   {
-    "id": 71,
+    "id": 41,
     "name": "bevy_sprite::sprite::Anchor",
     "type": "class",
     "useAs": [
@@ -4867,7 +4867,7 @@
     ]
   },
   {
-    "id": 69,
+    "id": 39,
     "name": "bevy_sprite::sprite::Anchor:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -4886,7 +4886,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 70,
+    "id": 40,
     "name": "bevy_sprite::sprite::Anchor::Custom",
     "type": "class",
     "useAs": [
@@ -4904,7 +4904,7 @@
     ]
   },
   {
-    "id": 536,
+    "id": 526,
     "name": "bevy_sprite::sprite::ScalingMode",
     "type": "class",
     "useAs": [
@@ -4922,7 +4922,7 @@
     ]
   },
   {
-    "id": 535,
+    "id": 525,
     "name": "bevy_sprite::sprite::ScalingMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -4937,7 +4937,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 159,
+    "id": 141,
     "name": "bevy_sprite::sprite::Sprite",
     "type": "class",
     "useAs": [
@@ -4999,7 +4999,7 @@
     ]
   },
   {
-    "id": 525,
+    "id": 516,
     "name": "bevy_sprite::sprite::SpriteImageMode",
     "type": "class",
     "useAs": [
@@ -5035,7 +5035,7 @@
     ]
   },
   {
-    "id": 521,
+    "id": 512,
     "name": "bevy_sprite::sprite::SpriteImageMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -5048,7 +5048,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 522,
+    "id": 513,
     "name": "bevy_sprite::sprite::SpriteImageMode::Scale",
     "type": "class",
     "useAs": [
@@ -5066,7 +5066,7 @@
     ]
   },
   {
-    "id": 523,
+    "id": 514,
     "name": "bevy_sprite::sprite::SpriteImageMode::Sliced",
     "type": "class",
     "useAs": [
@@ -5084,7 +5084,7 @@
     ]
   },
   {
-    "id": 524,
+    "id": 515,
     "name": "bevy_sprite::sprite::SpriteImageMode::Tiled",
     "type": "class",
     "useAs": [
@@ -5111,7 +5111,7 @@
     ]
   },
   {
-    "id": 538,
+    "id": 399,
     "name": "bevy_sprite::texture_slice::border_rect::BorderRect",
     "type": "class",
     "useAs": [
@@ -5143,7 +5143,7 @@
     ]
   },
   {
-    "id": 541,
+    "id": 509,
     "name": "bevy_sprite::texture_slice::slicer::SliceScaleMode",
     "type": "class",
     "useAs": [
@@ -5167,7 +5167,7 @@
     ]
   },
   {
-    "id": 539,
+    "id": 507,
     "name": "bevy_sprite::texture_slice::slicer::SliceScaleMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -5178,7 +5178,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 540,
+    "id": 508,
     "name": "bevy_sprite::texture_slice::slicer::SliceScaleMode::Tile",
     "type": "class",
     "useAs": [
@@ -5195,7 +5195,7 @@
     ]
   },
   {
-    "id": 537,
+    "id": 506,
     "name": "bevy_sprite::texture_slice::slicer::TextureSlicer",
     "type": "class",
     "useAs": [
@@ -5230,7 +5230,7 @@
     ]
   },
   {
-    "id": 234,
+    "id": 152,
     "name": "bevy_text::bounds::TextBounds",
     "type": "class",
     "useAs": [
@@ -5254,7 +5254,7 @@
     ]
   },
   {
-    "id": 213,
+    "id": 219,
     "name": "bevy_text::text2d::Text2d",
     "type": "class",
     "useAs": [
@@ -5271,7 +5271,7 @@
     ]
   },
   {
-    "id": 286,
+    "id": 426,
     "name": "bevy_text::text::FontSmoothing",
     "type": "class",
     "useAs": [
@@ -5289,7 +5289,7 @@
     ]
   },
   {
-    "id": 285,
+    "id": 425,
     "name": "bevy_text::text::FontSmoothing:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -5300,7 +5300,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 368,
+    "id": 375,
     "name": "bevy_text::text::JustifyText",
     "type": "class",
     "useAs": [
@@ -5318,7 +5318,7 @@
     ]
   },
   {
-    "id": 367,
+    "id": 374,
     "name": "bevy_text::text::JustifyText:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -5331,7 +5331,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 370,
+    "id": 377,
     "name": "bevy_text::text::LineBreak",
     "type": "class",
     "useAs": [
@@ -5349,7 +5349,7 @@
     ]
   },
   {
-    "id": 369,
+    "id": 376,
     "name": "bevy_text::text::LineBreak:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -5362,7 +5362,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 284,
+    "id": 424,
     "name": "bevy_text::text::LineHeight",
     "type": "class",
     "useAs": [
@@ -5392,7 +5392,7 @@
     ]
   },
   {
-    "id": 281,
+    "id": 421,
     "name": "bevy_text::text::LineHeight:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -5403,7 +5403,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 282,
+    "id": 422,
     "name": "bevy_text::text::LineHeight::Px",
     "type": "class",
     "useAs": [
@@ -5420,7 +5420,7 @@
     ]
   },
   {
-    "id": 283,
+    "id": 423,
     "name": "bevy_text::text::LineHeight::RelativeToFont",
     "type": "class",
     "useAs": [
@@ -5437,7 +5437,7 @@
     ]
   },
   {
-    "id": 20,
+    "id": 150,
     "name": "bevy_text::text::TextColor",
     "type": "class",
     "useAs": [
@@ -5454,7 +5454,7 @@
     ]
   },
   {
-    "id": 44,
+    "id": 102,
     "name": "bevy_text::text::TextFont",
     "type": "class",
     "useAs": [
@@ -5488,7 +5488,7 @@
     ]
   },
   {
-    "id": 101,
+    "id": 62,
     "name": "bevy_text::text::TextLayout",
     "type": "class",
     "useAs": [
@@ -5512,7 +5512,7 @@
     ]
   },
   {
-    "id": 74,
+    "id": 111,
     "name": "bevy_text::text::TextSpan",
     "type": "class",
     "useAs": [
@@ -5529,7 +5529,7 @@
     ]
   },
   {
-    "id": 459,
+    "id": 563,
     "name": "bevy_time::timer::TimerMode",
     "type": "class",
     "useAs": [
@@ -5547,7 +5547,7 @@
     ]
   },
   {
-    "id": 458,
+    "id": 562,
     "name": "bevy_time::timer::TimerMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -5558,7 +5558,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 51,
+    "id": 145,
     "name": "bevy_transform::components::global_transform::GlobalTransform",
     "type": "class",
     "useAs": [
@@ -5599,7 +5599,7 @@
     ]
   },
   {
-    "id": 63,
+    "id": 110,
     "name": "bevy_transform::components::transform::Transform",
     "type": "class",
     "useAs": [
@@ -5642,7 +5642,7 @@
     ]
   },
   {
-    "id": 211,
+    "id": 75,
     "name": "bevy_transform::components::transform::TransformTreeChanged",
     "type": "class",
     "useAs": [
@@ -5653,7 +5653,7 @@
     "members": []
   },
   {
-    "id": 189,
+    "id": 76,
     "name": "bevy_ui::UiScale",
     "type": "class",
     "useAs": [
@@ -5670,7 +5670,7 @@
     ]
   },
   {
-    "id": 132,
+    "id": 43,
     "name": "bevy_ui::focus::FocusPolicy",
     "type": "class",
     "useAs": [
@@ -5688,7 +5688,7 @@
     ]
   },
   {
-    "id": 131,
+    "id": 42,
     "name": "bevy_ui::focus::FocusPolicy:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -5699,7 +5699,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 14,
+    "id": 124,
     "name": "bevy_ui::focus::Interaction",
     "type": "class",
     "useAs": [
@@ -5717,7 +5717,7 @@
     ]
   },
   {
-    "id": 13,
+    "id": 123,
     "name": "bevy_ui::focus::Interaction:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -5729,7 +5729,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 57,
+    "id": 167,
     "name": "bevy_ui::focus::RelativeCursorPosition",
     "type": "class",
     "useAs": [
@@ -5762,7 +5762,7 @@
     ]
   },
   {
-    "id": 273,
+    "id": 286,
     "name": "bevy_ui::geometry::Val",
     "type": "class",
     "useAs": [
@@ -5816,7 +5816,7 @@
     ]
   },
   {
-    "id": 266,
+    "id": 279,
     "name": "bevy_ui::geometry::Val:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -5832,7 +5832,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 268,
+    "id": 281,
     "name": "bevy_ui::geometry::Val::Percent",
     "type": "class",
     "useAs": [
@@ -5849,7 +5849,7 @@
     ]
   },
   {
-    "id": 267,
+    "id": 280,
     "name": "bevy_ui::geometry::Val::Px",
     "type": "class",
     "useAs": [
@@ -5866,7 +5866,7 @@
     ]
   },
   {
-    "id": 272,
+    "id": 285,
     "name": "bevy_ui::geometry::Val::VMax",
     "type": "class",
     "useAs": [
@@ -5883,7 +5883,7 @@
     ]
   },
   {
-    "id": 271,
+    "id": 284,
     "name": "bevy_ui::geometry::Val::VMin",
     "type": "class",
     "useAs": [
@@ -5900,7 +5900,7 @@
     ]
   },
   {
-    "id": 270,
+    "id": 283,
     "name": "bevy_ui::geometry::Val::Vh",
     "type": "class",
     "useAs": [
@@ -5917,7 +5917,7 @@
     ]
   },
   {
-    "id": 269,
+    "id": 282,
     "name": "bevy_ui::geometry::Val::Vw",
     "type": "class",
     "useAs": [
@@ -5934,7 +5934,7 @@
     ]
   },
   {
-    "id": 152,
+    "id": 118,
     "name": "bevy_ui::measurement::ContentSize",
     "type": "class",
     "useAs": [
@@ -5945,7 +5945,7 @@
     "members": []
   },
   {
-    "id": 21,
+    "id": 69,
     "name": "bevy_ui::picking_backend::UiPickingCamera",
     "type": "class",
     "useAs": [
@@ -5956,7 +5956,7 @@
     "members": []
   },
   {
-    "id": 228,
+    "id": 156,
     "name": "bevy_ui::picking_backend::UiPickingSettings",
     "type": "class",
     "useAs": [
@@ -5973,7 +5973,7 @@
     ]
   },
   {
-    "id": 15,
+    "id": 234,
     "name": "bevy_ui::ui_node::BackgroundColor",
     "type": "class",
     "useAs": [
@@ -5990,7 +5990,7 @@
     ]
   },
   {
-    "id": 227,
+    "id": 147,
     "name": "bevy_ui::ui_node::BorderColor",
     "type": "class",
     "useAs": [
@@ -6007,7 +6007,7 @@
     ]
   },
   {
-    "id": 158,
+    "id": 94,
     "name": "bevy_ui::ui_node::BorderRadius",
     "type": "class",
     "useAs": [
@@ -6043,7 +6043,7 @@
     ]
   },
   {
-    "id": 53,
+    "id": 109,
     "name": "bevy_ui::ui_node::BoxShadowSamples",
     "type": "class",
     "useAs": [
@@ -6060,7 +6060,7 @@
     ]
   },
   {
-    "id": 56,
+    "id": 72,
     "name": "bevy_ui::ui_node::CalculatedClip",
     "type": "class",
     "useAs": [
@@ -6087,7 +6087,7 @@
     ]
   },
   {
-    "id": 181,
+    "id": 77,
     "name": "bevy_ui::ui_node::ComputedNode",
     "type": "class",
     "useAs": [
@@ -6179,7 +6179,7 @@
     ]
   },
   {
-    "id": 35,
+    "id": 54,
     "name": "bevy_ui::ui_node::ComputedNodeTarget",
     "type": "class",
     "useAs": [
@@ -6210,7 +6210,7 @@
     ]
   },
   {
-    "id": 32,
+    "id": 16,
     "name": "bevy_ui::ui_node::Outline",
     "type": "class",
     "useAs": [
@@ -6239,7 +6239,7 @@
     ]
   },
   {
-    "id": 571,
+    "id": 400,
     "name": "bevy_ui::ui_node::ResolvedBorderRadius",
     "type": "class",
     "useAs": [
@@ -6271,7 +6271,7 @@
     ]
   },
   {
-    "id": 45,
+    "id": 202,
     "name": "bevy_ui::ui_node::ScrollPosition",
     "type": "class",
     "useAs": [
@@ -6293,7 +6293,7 @@
     ]
   },
   {
-    "id": 143,
+    "id": 158,
     "name": "bevy_ui::ui_node::TextShadow",
     "type": "class",
     "useAs": [
@@ -6319,7 +6319,7 @@
     ]
   },
   {
-    "id": 129,
+    "id": 221,
     "name": "bevy_ui::ui_node::UiAntiAlias",
     "type": "class",
     "useAs": [
@@ -6337,7 +6337,7 @@
     ]
   },
   {
-    "id": 128,
+    "id": 220,
     "name": "bevy_ui::ui_node::UiAntiAlias:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -6348,7 +6348,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 26,
+    "id": 204,
     "name": "bevy_ui::ui_node::UiTargetCamera",
     "type": "class",
     "useAs": [
@@ -6365,7 +6365,7 @@
     ]
   },
   {
-    "id": 151,
+    "id": 146,
     "name": "bevy_ui::ui_node::ZIndex",
     "type": "class",
     "useAs": [
@@ -6382,7 +6382,7 @@
     ]
   },
   {
-    "id": 94,
+    "id": 177,
     "name": "bevy_ui::widget::button::Button",
     "type": "class",
     "useAs": [
@@ -6393,7 +6393,7 @@
     "members": []
   },
   {
-    "id": 210,
+    "id": 140,
     "name": "bevy_ui::widget::image::ImageNode",
     "type": "class",
     "useAs": [
@@ -6443,7 +6443,7 @@
     ]
   },
   {
-    "id": 6,
+    "id": 50,
     "name": "bevy_ui::widget::image::ImageNodeSize",
     "type": "class",
     "useAs": [
@@ -6464,7 +6464,7 @@
     ]
   },
   {
-    "id": 626,
+    "id": 497,
     "name": "bevy_ui::widget::image::NodeImageMode",
     "type": "class",
     "useAs": [
@@ -6494,7 +6494,7 @@
     ]
   },
   {
-    "id": 623,
+    "id": 494,
     "name": "bevy_ui::widget::image::NodeImageMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -6507,7 +6507,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 624,
+    "id": 495,
     "name": "bevy_ui::widget::image::NodeImageMode::Sliced",
     "type": "class",
     "useAs": [
@@ -6525,7 +6525,7 @@
     ]
   },
   {
-    "id": 625,
+    "id": 496,
     "name": "bevy_ui::widget::image::NodeImageMode::Tiled",
     "type": "class",
     "useAs": [
@@ -6552,7 +6552,7 @@
     ]
   },
   {
-    "id": 186,
+    "id": 31,
     "name": "bevy_ui::widget::label::Label",
     "type": "class",
     "useAs": [
@@ -6563,7 +6563,7 @@
     "members": []
   },
   {
-    "id": 85,
+    "id": 179,
     "name": "bevy_ui::widget::text::Text",
     "type": "class",
     "useAs": [
@@ -6580,7 +6580,7 @@
     ]
   },
   {
-    "id": 18,
+    "id": 47,
     "name": "bevy_ui::widget::text::TextNodeFlags",
     "type": "class",
     "useAs": [
@@ -6602,7 +6602,7 @@
     ]
   },
   {
-    "id": 436,
+    "id": 326,
     "name": "bevy_window::monitor::VideoMode",
     "type": "class",
     "useAs": [
@@ -6630,7 +6630,7 @@
     ]
   },
   {
-    "id": 549,
+    "id": 457,
     "name": "bevy_window::system_cursor::SystemCursorIcon",
     "type": "class",
     "useAs": [
@@ -6648,7 +6648,7 @@
     ]
   },
   {
-    "id": 548,
+    "id": 456,
     "name": "bevy_window::system_cursor::SystemCursorIcon:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -6691,7 +6691,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 413,
+    "id": 303,
     "name": "bevy_window::window::CompositeAlphaMode",
     "type": "class",
     "useAs": [
@@ -6709,7 +6709,7 @@
     ]
   },
   {
-    "id": 412,
+    "id": 302,
     "name": "bevy_window::window::CompositeAlphaMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -6723,7 +6723,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 428,
+    "id": 318,
     "name": "bevy_window::window::CursorGrabMode",
     "type": "class",
     "useAs": [
@@ -6741,7 +6741,7 @@
     ]
   },
   {
-    "id": 427,
+    "id": 317,
     "name": "bevy_window::window::CursorGrabMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -6753,7 +6753,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 397,
+    "id": 287,
     "name": "bevy_window::window::CursorOptions",
     "type": "class",
     "useAs": [
@@ -6781,7 +6781,7 @@
     ]
   },
   {
-    "id": 415,
+    "id": 305,
     "name": "bevy_window::window::EnabledButtons",
     "type": "class",
     "useAs": [
@@ -6808,7 +6808,7 @@
     ]
   },
   {
-    "id": 418,
+    "id": 308,
     "name": "bevy_window::window::InternalWindowState",
     "type": "class",
     "useAs": [
@@ -6849,7 +6849,7 @@
     ]
   },
   {
-    "id": 432,
+    "id": 322,
     "name": "bevy_window::window::MonitorSelection",
     "type": "class",
     "useAs": [
@@ -6879,7 +6879,7 @@
     ]
   },
   {
-    "id": 429,
+    "id": 319,
     "name": "bevy_window::window::MonitorSelection:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -6892,7 +6892,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 431,
+    "id": 321,
     "name": "bevy_window::window::MonitorSelection::Entity",
     "type": "class",
     "useAs": [
@@ -6909,7 +6909,7 @@
     ]
   },
   {
-    "id": 430,
+    "id": 320,
     "name": "bevy_window::window::MonitorSelection::Index",
     "type": "class",
     "useAs": [
@@ -6926,7 +6926,7 @@
     ]
   },
   {
-    "id": 399,
+    "id": 289,
     "name": "bevy_window::window::PresentMode",
     "type": "class",
     "useAs": [
@@ -6944,7 +6944,7 @@
     ]
   },
   {
-    "id": 398,
+    "id": 288,
     "name": "bevy_window::window::PresentMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -6959,7 +6959,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 187,
+    "id": 80,
     "name": "bevy_window::window::PrimaryWindow",
     "type": "class",
     "useAs": [
@@ -6970,7 +6970,7 @@
     "members": []
   },
   {
-    "id": 435,
+    "id": 325,
     "name": "bevy_window::window::VideoModeSelection",
     "type": "class",
     "useAs": [
@@ -6994,7 +6994,7 @@
     ]
   },
   {
-    "id": 433,
+    "id": 323,
     "name": "bevy_window::window::VideoModeSelection:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7005,7 +7005,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 434,
+    "id": 324,
     "name": "bevy_window::window::VideoModeSelection::Specific",
     "type": "class",
     "useAs": [
@@ -7023,7 +7023,7 @@
     ]
   },
   {
-    "id": 417,
+    "id": 307,
     "name": "bevy_window::window::WindowLevel",
     "type": "class",
     "useAs": [
@@ -7041,7 +7041,7 @@
     ]
   },
   {
-    "id": 416,
+    "id": 306,
     "name": "bevy_window::window::WindowLevel:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7053,7 +7053,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 403,
+    "id": 293,
     "name": "bevy_window::window::WindowMode",
     "type": "class",
     "useAs": [
@@ -7083,7 +7083,7 @@
     ]
   },
   {
-    "id": 400,
+    "id": 290,
     "name": "bevy_window::window::WindowMode:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7095,7 +7095,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 401,
+    "id": 291,
     "name": "bevy_window::window::WindowMode::BorderlessFullscreen",
     "type": "class",
     "useAs": [
@@ -7113,7 +7113,7 @@
     ]
   },
   {
-    "id": 402,
+    "id": 292,
     "name": "bevy_window::window::WindowMode::Fullscreen",
     "type": "class",
     "useAs": [
@@ -7137,7 +7137,7 @@
     ]
   },
   {
-    "id": 407,
+    "id": 297,
     "name": "bevy_window::window::WindowPosition",
     "type": "class",
     "useAs": [
@@ -7167,7 +7167,7 @@
     ]
   },
   {
-    "id": 404,
+    "id": 294,
     "name": "bevy_window::window::WindowPosition:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7179,7 +7179,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 406,
+    "id": 296,
     "name": "bevy_window::window::WindowPosition::At",
     "type": "class",
     "useAs": [
@@ -7197,7 +7197,7 @@
     ]
   },
   {
-    "id": 405,
+    "id": 295,
     "name": "bevy_window::window::WindowPosition::Centered",
     "type": "class",
     "useAs": [
@@ -7215,7 +7215,7 @@
     ]
   },
   {
-    "id": 388,
+    "id": 623,
     "name": "bevy_window::window::WindowRef",
     "type": "class",
     "useAs": [
@@ -7239,7 +7239,7 @@
     ]
   },
   {
-    "id": 386,
+    "id": 621,
     "name": "bevy_window::window::WindowRef:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7250,7 +7250,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 387,
+    "id": 622,
     "name": "bevy_window::window::WindowRef::Entity",
     "type": "class",
     "useAs": [
@@ -7267,7 +7267,7 @@
     ]
   },
   {
-    "id": 414,
+    "id": 304,
     "name": "bevy_window::window::WindowResizeConstraints",
     "type": "class",
     "useAs": [
@@ -7299,7 +7299,7 @@
     ]
   },
   {
-    "id": 408,
+    "id": 298,
     "name": "bevy_window::window::WindowResolution",
     "type": "class",
     "useAs": [
@@ -7332,7 +7332,7 @@
     ]
   },
   {
-    "id": 454,
+    "id": 345,
     "name": "bevy_window::window::WindowTheme",
     "type": "class",
     "useAs": [
@@ -7350,7 +7350,7 @@
     ]
   },
   {
-    "id": 453,
+    "id": 344,
     "name": "bevy_window::window::WindowTheme:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7361,7 +7361,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 167,
+    "id": 134,
     "name": "bevy_winit::cursor::CursorIcon",
     "type": "class",
     "useAs": [
@@ -7391,7 +7391,7 @@
     ]
   },
   {
-    "id": 164,
+    "id": 131,
     "name": "bevy_winit::cursor::CursorIcon:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7402,7 +7402,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 165,
+    "id": 132,
     "name": "bevy_winit::cursor::CursorIcon::Custom",
     "type": "class",
     "useAs": [
@@ -7420,7 +7420,7 @@
     ]
   },
   {
-    "id": 166,
+    "id": 133,
     "name": "bevy_winit::cursor::CursorIcon::System",
     "type": "class",
     "useAs": [
@@ -7438,7 +7438,7 @@
     ]
   },
   {
-    "id": 547,
+    "id": 455,
     "name": "bevy_winit::custom_cursor::CustomCursor",
     "type": "class",
     "useAs": [
@@ -7462,7 +7462,7 @@
     ]
   },
   {
-    "id": 545,
+    "id": 453,
     "name": "bevy_winit::custom_cursor::CustomCursor:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7472,7 +7472,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 546,
+    "id": 454,
     "name": "bevy_winit::custom_cursor::CustomCursor::Image",
     "type": "class",
     "useAs": [
@@ -7490,7 +7490,7 @@
     ]
   },
   {
-    "id": 550,
+    "id": 458,
     "name": "bevy_winit::custom_cursor::CustomCursorImage",
     "type": "class",
     "useAs": [
@@ -7538,7 +7538,7 @@
     ]
   },
   {
-    "id": 351,
+    "id": 249,
     "name": "core::option::Option<(bevy_ecs::entity::Entity, bevy_ecs_tilemap::tiles::TilePos, u32)>",
     "type": "class",
     "useAs": [
@@ -7562,7 +7562,7 @@
     ]
   },
   {
-    "id": 349,
+    "id": 247,
     "name": "core::option::Option<(bevy_ecs::entity::Entity, bevy_ecs_tilemap::tiles::TilePos, u32)>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7573,7 +7573,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 350,
+    "id": 248,
     "name": "core::option::Option<(bevy_ecs::entity::Entity, bevy_ecs_tilemap::tiles::TilePos, u32)>::Some",
     "type": "class",
     "useAs": [
@@ -7591,7 +7591,7 @@
     ]
   },
   {
-    "id": 348,
+    "id": 246,
     "name": "core::option::Option<(bevy_ecs::entity::Entity, u32)>",
     "type": "class",
     "useAs": [
@@ -7615,7 +7615,7 @@
     ]
   },
   {
-    "id": 346,
+    "id": 244,
     "name": "core::option::Option<(bevy_ecs::entity::Entity, u32)>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7626,7 +7626,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 347,
+    "id": 245,
     "name": "core::option::Option<(bevy_ecs::entity::Entity, u32)>::Some",
     "type": "class",
     "useAs": [
@@ -7644,7 +7644,7 @@
     ]
   },
   {
-    "id": 426,
+    "id": 316,
     "name": "core::option::Option<(u8, u8)>",
     "type": "class",
     "useAs": [
@@ -7668,7 +7668,7 @@
     ]
   },
   {
-    "id": 424,
+    "id": 314,
     "name": "core::option::Option<(u8, u8)>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7679,7 +7679,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 425,
+    "id": 315,
     "name": "core::option::Option<(u8, u8)>::Some",
     "type": "class",
     "useAs": [
@@ -7697,7 +7697,7 @@
     ]
   },
   {
-    "id": 411,
+    "id": 301,
     "name": "core::option::Option<alloc::string::String>",
     "type": "class",
     "useAs": [
@@ -7721,7 +7721,7 @@
     ]
   },
   {
-    "id": 409,
+    "id": 299,
     "name": "core::option::Option<alloc::string::String>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7732,7 +7732,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 410,
+    "id": 300,
     "name": "core::option::Option<alloc::string::String>::Some",
     "type": "class",
     "useAs": [
@@ -7749,7 +7749,7 @@
     ]
   },
   {
-    "id": 327,
+    "id": 535,
     "name": "core::option::Option<bevy_audio::audio::SpatialScale>",
     "type": "class",
     "useAs": [
@@ -7773,7 +7773,7 @@
     ]
   },
   {
-    "id": 325,
+    "id": 533,
     "name": "core::option::Option<bevy_audio::audio::SpatialScale>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7784,7 +7784,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 326,
+    "id": 534,
     "name": "core::option::Option<bevy_audio::audio::SpatialScale>::Some",
     "type": "class",
     "useAs": [
@@ -7802,7 +7802,7 @@
     ]
   },
   {
-    "id": 517,
+    "id": 463,
     "name": "core::option::Option<bevy_image::texture_atlas::TextureAtlas>",
     "type": "class",
     "useAs": [
@@ -7826,7 +7826,7 @@
     ]
   },
   {
-    "id": 515,
+    "id": 461,
     "name": "core::option::Option<bevy_image::texture_atlas::TextureAtlas>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7837,7 +7837,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 516,
+    "id": 462,
     "name": "core::option::Option<bevy_image::texture_atlas::TextureAtlas>::Some",
     "type": "class",
     "useAs": [
@@ -7855,7 +7855,7 @@
     ]
   },
   {
-    "id": 446,
+    "id": 337,
     "name": "core::option::Option<bevy_math::compass::CompassOctant>",
     "type": "class",
     "useAs": [
@@ -7879,7 +7879,7 @@
     ]
   },
   {
-    "id": 444,
+    "id": 335,
     "name": "core::option::Option<bevy_math::compass::CompassOctant>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7890,7 +7890,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 445,
+    "id": 336,
     "name": "core::option::Option<bevy_math::compass::CompassOctant>::Some",
     "type": "class",
     "useAs": [
@@ -7908,7 +7908,7 @@
     ]
   },
   {
-    "id": 520,
+    "id": 493,
     "name": "core::option::Option<bevy_math::rects::rect::Rect>",
     "type": "class",
     "useAs": [
@@ -7932,7 +7932,7 @@
     ]
   },
   {
-    "id": 518,
+    "id": 491,
     "name": "core::option::Option<bevy_math::rects::rect::Rect>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7943,7 +7943,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 519,
+    "id": 492,
     "name": "core::option::Option<bevy_math::rects::rect::Rect>::Some",
     "type": "class",
     "useAs": [
@@ -7961,7 +7961,7 @@
     ]
   },
   {
-    "id": 555,
+    "id": 466,
     "name": "core::option::Option<bevy_math::rects::urect::URect>",
     "type": "class",
     "useAs": [
@@ -7985,7 +7985,7 @@
     ]
   },
   {
-    "id": 553,
+    "id": 464,
     "name": "core::option::Option<bevy_math::rects::urect::URect>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -7996,7 +7996,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 554,
+    "id": 465,
     "name": "core::option::Option<bevy_math::rects::urect::URect>::Some",
     "type": "class",
     "useAs": [
@@ -8014,7 +8014,7 @@
     ]
   },
   {
-    "id": 384,
+    "id": 619,
     "name": "core::option::Option<bevy_render::camera::camera::SubCameraView>",
     "type": "class",
     "useAs": [
@@ -8038,7 +8038,7 @@
     ]
   },
   {
-    "id": 382,
+    "id": 617,
     "name": "core::option::Option<bevy_render::camera::camera::SubCameraView>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -8049,7 +8049,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 383,
+    "id": 618,
     "name": "core::option::Option<bevy_render::camera::camera::SubCameraView>::Some",
     "type": "class",
     "useAs": [
@@ -8067,7 +8067,7 @@
     ]
   },
   {
-    "id": 421,
+    "id": 311,
     "name": "core::option::Option<bevy_window::window::WindowTheme>",
     "type": "class",
     "useAs": [
@@ -8091,7 +8091,7 @@
     ]
   },
   {
-    "id": 419,
+    "id": 309,
     "name": "core::option::Option<bevy_window::window::WindowTheme>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -8102,7 +8102,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 420,
+    "id": 310,
     "name": "core::option::Option<bevy_window::window::WindowTheme>::Some",
     "type": "class",
     "useAs": [
@@ -8120,7 +8120,7 @@
     ]
   },
   {
-    "id": 443,
+    "id": 334,
     "name": "core::option::Option<bool>",
     "type": "class",
     "useAs": [
@@ -8144,7 +8144,7 @@
     ]
   },
   {
-    "id": 441,
+    "id": 332,
     "name": "core::option::Option<bool>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -8155,7 +8155,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 442,
+    "id": 333,
     "name": "core::option::Option<bool>::Some",
     "type": "class",
     "useAs": [
@@ -8172,7 +8172,7 @@
     ]
   },
   {
-    "id": 440,
+    "id": 331,
     "name": "core::option::Option<f32>",
     "type": "class",
     "useAs": [
@@ -8196,7 +8196,7 @@
     ]
   },
   {
-    "id": 438,
+    "id": 329,
     "name": "core::option::Option<f32>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -8207,7 +8207,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 439,
+    "id": 330,
     "name": "core::option::Option<f32>::Some",
     "type": "class",
     "useAs": [
@@ -8224,7 +8224,7 @@
     ]
   },
   {
-    "id": 449,
+    "id": 340,
     "name": "core::option::Option<glam::DVec2>",
     "type": "class",
     "useAs": [
@@ -8248,7 +8248,7 @@
     ]
   },
   {
-    "id": 447,
+    "id": 338,
     "name": "core::option::Option<glam::DVec2>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -8259,7 +8259,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 448,
+    "id": 339,
     "name": "core::option::Option<glam::DVec2>::Some",
     "type": "class",
     "useAs": [
@@ -8277,7 +8277,7 @@
     ]
   },
   {
-    "id": 305,
+    "id": 413,
     "name": "core::option::Option<glam::Vec2>",
     "type": "class",
     "useAs": [
@@ -8301,7 +8301,7 @@
     ]
   },
   {
-    "id": 303,
+    "id": 411,
     "name": "core::option::Option<glam::Vec2>:::Variant",
     "type": "enum",
     "storageType": "string",
@@ -8312,7 +8312,7 @@
     "valuesAsFlags": false
   },
   {
-    "id": 304,
+    "id": 412,
     "name": "core::option::Option<glam::Vec2>::Some",
     "type": "class",
     "useAs": [
@@ -8330,7 +8330,7 @@
     ]
   },
   {
-    "id": 292,
+    "id": 536,
     "name": "glam::Affine3A",
     "type": "class",
     "useAs": [
@@ -8374,7 +8374,7 @@
     ]
   },
   {
-    "id": 452,
+    "id": 343,
     "name": "glam::DVec2",
     "type": "class",
     "useAs": [
@@ -8396,7 +8396,7 @@
     ]
   },
   {
-    "id": 437,
+    "id": 328,
     "name": "glam::IVec2",
     "type": "class",
     "useAs": [
@@ -8418,7 +8418,7 @@
     ]
   },
   {
-    "id": 293,
+    "id": 537,
     "name": "glam::Mat3A",
     "type": "class",
     "useAs": [
@@ -8460,7 +8460,7 @@
     ]
   },
   {
-    "id": 242,
+    "id": 354,
     "name": "glam::Quat",
     "type": "class",
     "useAs": [
@@ -8492,7 +8492,7 @@
     ]
   },
   {
-    "id": 237,
+    "id": 327,
     "name": "glam::UVec2",
     "type": "class",
     "useAs": [
@@ -8514,7 +8514,7 @@
     ]
   },
   {
-    "id": 362,
+    "id": 601,
     "name": "glam::UVec3",
     "type": "class",
     "useAs": [
@@ -8541,7 +8541,7 @@
     ]
   },
   {
-    "id": 260,
+    "id": 266,
     "name": "glam::Vec2",
     "type": "class",
     "useAs": [
@@ -8563,7 +8563,7 @@
     ]
   },
   {
-    "id": 316,
+    "id": 364,
     "name": "glam::Vec3",
     "type": "class",
     "useAs": [
@@ -8590,7 +8590,7 @@
     ]
   },
   {
-    "id": 294,
+    "id": 538,
     "name": "glam::Vec3A",
     "type": "class",
     "useAs": [
